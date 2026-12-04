@@ -129,6 +129,7 @@ accounting.reports.profitandloss.read
 accounting.reports.trialbalance.read
 accounting.contacts 
 accounting.settings 
+accounting.attachments.read
 payroll.settings 
 payroll.employees 
 payroll.timesheets
